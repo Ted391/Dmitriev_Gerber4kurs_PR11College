@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="fb4eda34c472453aad0279a4318e4d7d" Name="Diagram1">
+        <EntityTypeShape EntityType="Dmitriev_Gerber_PR11CollegeModel.Classroom" Width="1.5" PointX="3" PointY="2.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="Dmitriev_Gerber_PR11CollegeModel.Curriculum" Width="1.5" PointX="3" PointY="5.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="Dmitriev_Gerber_PR11CollegeModel.Discipline" Width="1.5" PointX="0.75" PointY="2.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="Dmitriev_Gerber_PR11CollegeModel.Equipment" Width="1.5" PointX="5.25" PointY="2.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="Dmitriev_Gerber_PR11CollegeModel.Grade" Width="1.5" PointX="7.5" PointY="9.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="Dmitriev_Gerber_PR11CollegeModel.LibraryItem" Width="1.5" PointX="5.25" PointY="16.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="Dmitriev_Gerber_PR11CollegeModel.LibraryLoan" Width="1.5" PointX="7.5" PointY="12.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="Dmitriev_Gerber_PR11CollegeModel.Schedule" Width="1.5" PointX="5.25" PointY="8" IsExpanded="true" />
+        <EntityTypeShape EntityType="Dmitriev_Gerber_PR11CollegeModel.Specialty" Width="1.5" PointX="0.75" PointY="5.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="Dmitriev_Gerber_PR11CollegeModel.Student" Width="1.5" PointX="5.25" PointY="12.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="Dmitriev_Gerber_PR11CollegeModel.StudyGroup" Width="1.5" PointX="3" PointY="8.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="Dmitriev_Gerber_PR11CollegeModel.sysdiagrams" Width="1.5" PointX="7.75" PointY="0.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="Dmitriev_Gerber_PR11CollegeModel.Teacher" Width="1.5" PointX="3" PointY="12.125" IsExpanded="true" />
+        <AssociationConnector Association="Dmitriev_Gerber_PR11CollegeModel.FK__Equipment__Class__49C3F6B7" ManuallyRouted="false" />
+        <AssociationConnector Association="Dmitriev_Gerber_PR11CollegeModel.FK__Schedule__Classr__4F7CD00D" ManuallyRouted="false" />
+        <AssociationConnector Association="Dmitriev_Gerber_PR11CollegeModel.FK__Curriculu__Disci__44FF419A" ManuallyRouted="false" />
+        <AssociationConnector Association="Dmitriev_Gerber_PR11CollegeModel.FK__Curriculu__Speci__440B1D61" ManuallyRouted="false" />
+        <AssociationConnector Association="Dmitriev_Gerber_PR11CollegeModel.FK__Schedule__Discip__4D94879B" ManuallyRouted="false" />
+        <AssociationConnector Association="Dmitriev_Gerber_PR11CollegeModel.FK__Grade__ScheduleI__534D60F1" ManuallyRouted="false" />
+        <AssociationConnector Association="Dmitriev_Gerber_PR11CollegeModel.FK__Grade__StudentId__52593CB8" ManuallyRouted="false" />
+        <AssociationConnector Association="Dmitriev_Gerber_PR11CollegeModel.FK__LibraryLo__ItemI__5AEE82B9" ManuallyRouted="false" />
+        <AssociationConnector Association="Dmitriev_Gerber_PR11CollegeModel.FK__LibraryLo__Stude__59FA5E80" ManuallyRouted="false" />
+        <AssociationConnector Association="Dmitriev_Gerber_PR11CollegeModel.FK__Schedule__GroupI__4CA06362" ManuallyRouted="false" />
+        <AssociationConnector Association="Dmitriev_Gerber_PR11CollegeModel.FK__Schedule__Teache__4E88ABD4" ManuallyRouted="false" />
+        <AssociationConnector Association="Dmitriev_Gerber_PR11CollegeModel.FK__StudyGrou__Speci__398D8EEE" ManuallyRouted="false" />
+        <AssociationConnector Association="Dmitriev_Gerber_PR11CollegeModel.FK__Student__GroupId__3C69FB99" ManuallyRouted="false" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>
